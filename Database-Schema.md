@@ -52,6 +52,8 @@
 | `id`            | integer       | serial, not null, primary key |
 | authorId        | integer       | not null, foreignKey          |
 | spotId          | integer       | not null, foreignKey          |
+| rating          | integer       | not null                      |
+| body            | text          | not null                      |
 
 - A `review` **.belongsTo** `user`
 - A `review` **.belongsTo** `spot`
