@@ -1,4 +1,4 @@
-[[/images/Veni-Vidi-Voravi.png|Database Schema]]
+[[(insert path to image here)|Database Schema]]
 
 ## `Users`
 | **Column Name** | **Data Type** | **Details**                   | 
