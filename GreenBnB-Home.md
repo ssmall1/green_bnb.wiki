@@ -5,7 +5,7 @@ _GreenBnB_, an [Airbnb](https://www.airbnb.com/) clone, is a platform that allow
 ## [MVP and Features List](https://github.com/ssmall1/green_bnb/wiki/MVP-&-Features-List)
 List of features needed for the minimum viable product, MVP.
 
-## [API Documentation](insert link to api here)
+## [API Documentation](https://github.com/ssmall1/green_bnb/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend. 
 
 ## [Database Schema](https://github.com/ssmall1/green_bnb/wiki/Database-Schema)
