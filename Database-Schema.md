@@ -21,6 +21,7 @@
 | `id`            | integer       | serial, not null, primary key |
 | title           | string(100)   | not null                      | 
 | price           | numeric       | not null                      |
+| ecoFeatures     | text          | not null                      |
 | description     | text          | not null                      |
 | imageURL        | string(255)   | not null                      |
 | address         | string(50)    | not null, unique              | 
