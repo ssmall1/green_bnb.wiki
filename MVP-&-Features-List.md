@@ -21,7 +21,7 @@
 - Each spot will display views including a rating and comments.
 - All reviews are available for viewing.
 - Users can leave a review if they have a booking on that spot.
-- Users can edit or delete their own reviews.
+- Users can delete their own reviews.
 - Hosts cannot delete reviews on their spots.
 
 ## 5. Production README.
