@@ -5,7 +5,7 @@
 |-----------------|---------------|-------------------------------|
 | `id`            | integer       | serial, not null, primary key |
 | email           | string(75)    | not null, unique              |
-| username        | string(75)    | not null, unique              |
+| username        | string(30)    | not null, unique              |
 | hashedPW        | string.binary | not null                      |
 | firstName       | string(50)    | not null                      |
 | lastName        | string(50)    | not null                      |
