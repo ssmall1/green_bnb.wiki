@@ -8,7 +8,7 @@ List of features needed for the minimum viable product, MVP.
 ## [API Documentation](insert link to api here)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend. 
 
-## [Database Schema](insert db schema here)
+## [Database Schema](https://github.com/ssmall1/green_bnb/wiki/Database-Schema)
 Schema of the PostgreSQL database.
 
 ## [Front End Routes](insert routes page here)
