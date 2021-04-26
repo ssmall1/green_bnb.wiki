@@ -1,5 +1,4 @@
 # Welcome to the GreenBnB Wiki!
-This example will be based off [Airbnb](https://www.airbnb.com/).
 
 _GreenBnB_, an [Airbnb](https://www.airbnb.com/) clone, is a platform that allows hosts and guests to find environmentally friendly basecamps for their adventures around the world.
 
