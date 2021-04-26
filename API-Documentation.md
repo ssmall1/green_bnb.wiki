@@ -14,6 +14,6 @@
 - DELETE /api/bookings/bookerId
 
 ## Reviews
-#### A logged in user can create, and delete their own reviews
+#### A logged in user can create and delete their own reviews
 - POST /api/spots/:id/reviews
 - DELETE /api/spots/:id/reviews/:id
