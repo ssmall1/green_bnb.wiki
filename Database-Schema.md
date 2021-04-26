@@ -1,4 +1,4 @@
-[[(insert path to image here)|Database Schema]]
+[[/images/schema.png|Database Schema]]
 
 ## `Users`
 | **Column Name** | **Data Type** | **Details**                   | 
