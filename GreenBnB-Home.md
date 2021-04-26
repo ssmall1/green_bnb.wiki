@@ -3,7 +3,7 @@ This example will be based off [Airbnb](https://www.airbnb.com/).
 
 _GreenBnB_, an [Airbnb](https://www.airbnb.com/) clone, is a platform that allows hosts and guests to find environmentally friendly basecamps for their adventures around the world.
 
-## [Feature List](insert feature link here)
+## [Feature List](https://github.com/ssmall1/green_bnb/wiki/MVP-&-Features-List)
 List of features needed for the minimum viable product, MVP.
 
 ## [API Documentation](insert link to api here)
