@@ -9,7 +9,7 @@
 | hashedPW        | string.binary | not null                      |
 | firstName       | string(50)    | not null                      |
 | lastName        | string(50)    | not null                      |
-| imageURL        | string(255)   | not null                      |
+| imageUrl        | string(255)   | not null                      |
 
 - A `user` **.hasMany** `spots`
 - A `user` **.hasMany** `bookings`
