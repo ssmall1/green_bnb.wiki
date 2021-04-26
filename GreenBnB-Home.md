@@ -15,7 +15,7 @@ Schema of the PostgreSQL database.
 ## [Front End Routes](insert routes page here)
 Routes that return an HTML page that the user can interact with
 
-## [Technologies]
+## Technologies
 - Javascript
 - React
 - Redux
