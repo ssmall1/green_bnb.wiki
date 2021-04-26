@@ -4,7 +4,8 @@
 | **Column Name** | **Data Type** | **Details**                   | 
 |-----------------|---------------|-------------------------------|
 | `id`            | integer       | serial, not null, primary key |
-| emailAddress    | string(75)    | not null, unique              |
+| email           | string(75)    | not null, unique              |
+| username        | string(75)    | not null, unique              |
 | hashedPW        | string.binary | not null                      |
 | firstName       | string(50)    | not null                      |
 | lastName        | string(50)    | not null                      |
