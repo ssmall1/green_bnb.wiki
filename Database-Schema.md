@@ -30,7 +30,7 @@
 | ownerId         | integer       | not null, foreignKey          |
 
 - A `spot` **.hasMany** `reviews`
-- A `story` **.hasMany** `bookings`
+- A `spot` **.hasMany** `bookings`
 - FOREIGN KEY `ownerId` REFERENCES `Users(id)`
 
 ## Bookings
