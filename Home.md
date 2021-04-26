@@ -11,7 +11,7 @@ API routes that return JSON and that will be used by the frontend routes for acc
 ## [Database Schema](https://github.com/ssmall1/green_bnb/wiki/Database-Schema)
 Schema of the PostgreSQL database.
 
-## [Front End Routes](insert routes page here)
+## [Front End Routes](https://github.com/ssmall1/green_bnb/wiki/Front-End-Routes)
 Routes that return an HTML page that the user can interact with
 
 ## Technologies
