@@ -26,4 +26,4 @@ Routes that return an HTML page that the user can interact with
 ## Additional Photos From:
 - Katerina Limpitsouni
 - Dimitar Karanikolov
-- freepik.com
+- [Free Pik](https://freepik.com)
