@@ -22,3 +22,8 @@ Routes that return an HTML page that the user can interact with
 - Express
 - PostgreSQL
 - Hosting on Heroku
+
+## Additional Photos From:
+- Katerina Limpitsouni
+- Dimitar Karanikolov
+- freepik.com
